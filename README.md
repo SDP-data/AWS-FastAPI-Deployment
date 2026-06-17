@@ -45,3 +45,13 @@ FastAPI Application
 - HTTPS certificates
 - Custom domain
 - Database integration
+
+## Live Deployment
+
+FastAPI application successfully deployed on AWS EC2 using Docker.
+
+Public Endpoint:
+
+http://18.217.76.119:8000
+
+![Deployment Screenshot](deployment_screenshot.png)
